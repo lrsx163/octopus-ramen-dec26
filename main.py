@@ -1,4 +1,9 @@
-"""Eight Arms, One Ramen Pot — copy the square illustration to /output."""
+"""Eight Arms, One Ramen Pot — copy the square illustration to /output.
+
+The entry image is the committed 1024x1024 ``entry.png`` beside this file;
+this program only copies it to ``/output/entry.png`` unchanged, so the
+judged picture is exactly the one in the repository.
+"""
 
 import os
 import shutil
